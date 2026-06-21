@@ -1,0 +1,35 @@
+name: contracts_for_money_field
+description: >-
+  Dev-only conformance kit for money_field: the widget's Gherkin acceptance
+  contract executed as Patrol widget tests (bdd_widget_test), plus the pump/seam
+  harness, an honest-red test, and the version guard. Never released.
+publish_to: none
+version: 0.1.0
+resolution: workspace
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  money_field:
+    path: ../money_field
+  abc_accounting:
+    git:
+      url: https://github.com/rayk/abc-accounting.git
+      ref: main
+  bnd_eac:
+    git:
+      url: https://github.com/rayk/bounded.git
+      ref: 'bnd-eac/v0.2.0'
+      path: packages/bnd-eac
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bdd_widget_test: ^2.1.4
+  build_runner: ^2.8.0
+  patrol_finders: ^3.5.0
+  flutter_lints: ^5.0.0

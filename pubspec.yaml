@@ -1,0 +1,7 @@
+name: money_field_workspace
+publish_to: none
+environment:
+  sdk: ^3.8.0
+workspace:
+  - money_field
+  - money_field_contracts

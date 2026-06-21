@@ -1,0 +1,30 @@
+name: money_field
+description: >-
+  A reusable Flutter widget for entering a monetary amount and submitting a
+  deposit/withdraw action, with a pluggable format contract. The Flutter-package
+  exemplar of the bounded-package pattern; imported by account_app.
+publish_to: none
+version: 0.1.0
+resolution: workspace
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  abc_accounting:
+    git:
+      url: https://github.com/rayk/abc-accounting.git
+      ref: main
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bnd_eac:
+    git:
+      url: https://github.com/rayk/bounded.git
+      ref: 'bnd-eac/v0.2.0'
+      path: packages/bnd-eac

@@ -1,0 +1,17 @@
+# Dart/Flutter build artifacts
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Single workspace lockfile — resolved against a private dep + path override,
+# so not meaningful to commit for this exemplar.
+pubspec.lock
+
+# NOTE: pubspec_overrides.yaml IS committed here (it points abc_accounting at the
+# parent ref-examplar checkout, so this nested example builds out of the box).
+# Delete it when extracting this example to its own repo.
+
+# IDE
+.idea/
+.vscode/

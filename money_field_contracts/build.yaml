@@ -1,0 +1,14 @@
+# Generate Patrol *widget* tests (patrolWidgetTest) that run under `flutter test`
+# with no device. See contracts_for_account_app/build.yaml for the rationale.
+targets:
+  $default:
+    builders:
+      bdd_widget_test|featureBuilder:
+        options:
+          testMethodName: patrolWidgetTest
+          testerName: $
+          testerType: PatrolTester
+          includeIntegrationTestBinding: false
+          customHeaders:
+            - "import 'package:flutter_test/flutter_test.dart';"
+            - "import 'package:patrol_finders/patrol_finders.dart';"

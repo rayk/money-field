@@ -1,0 +1,7 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    # bdd_widget_test owns the generated *_test.dart files (they carry their own
+    # ignore headers); don't lint them. Hand-written step/ files are linted.
+    - "**/*.feature"

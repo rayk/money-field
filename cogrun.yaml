@@ -1,0 +1,7 @@
+apiVersion: cogrun/v1
+kind: TargetConfig
+target:
+  kind: flutter-package
+  name: money-field
+gates:
+  profile: standard
